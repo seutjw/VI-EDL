@@ -1,4 +1,4 @@
-\# Code for Variational Inference for Evidential Deep Learning (VI-EDL)
+# Code for Variational Inference for Evidential Deep Learning (VI-EDL)
 
 
 
@@ -6,7 +6,7 @@ This repository contains the source code for the VI-EDL framework evaluated on t
 
 
 
-\## Environment Setup
+## Environment Setup
 
 To install the required dependencies, run:
 
@@ -16,7 +16,7 @@ pip install -r requirements.txt
 
 
 
-\## Run
+## Run
 
 python VIEDL.py
 
